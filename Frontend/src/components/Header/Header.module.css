@@ -1,0 +1,80 @@
+
+.header {
+  width: 100%;
+  height: 75px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-sizing: border-box;
+  /* border-bottom: 1px solid #e5e7eb; */
+  background-color: #2e2f31;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: 800;
+  /* color: #111827; */
+  letter-spacing: -1px;
+  cursor: pointer;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.loginBtn,
+.registerBtn {
+  padding: 10px 24px;
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: 7px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.loginBtn {
+  background: transparent;
+  color: #fff;
+  border: 1px solid #d1d5db;
+}
+
+.loginBtn:hover {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.registerBtn {
+  background: #111827;
+  color: #ffffff;
+  border: 1px solid #111827;
+}
+
+.registerBtn:hover {
+  background: #00c500;
+  border-color: #374151;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .header {
+    height: 65px;
+    padding: 0 5%;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .nav {
+    gap: 8px;
+  }
+
+  .loginBtn,
+  .registerBtn {
+    padding: 9px 13px;
+    font-size: 13px;
+  }
+}

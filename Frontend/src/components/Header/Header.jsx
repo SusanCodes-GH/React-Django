@@ -1,20 +1,19 @@
 import styles from "./Header.module.css";
+import { Link } from 'react-router-dom'
 
 const Header = () => {
   return (
     <header className={styles.header}>
-      <div className={styles.logo}>
-        Darwin
-      </div>
+      <Link className={`${styles.logo} lnk`} to="/" >Darwin</Link>
 
       <nav className={styles.nav}>
-        <button className={styles.loginBtn}>
+        <Link className={`${styles.loginBtn} lnk`} to='/login' >
           Login
-        </button>
+        </Link>
 
-        <button className={styles.registerBtn}>
+        <Link className={`${styles.registerBtn} lnk`} to='/register' >
           Register
-        </button>
+        </Link>
       </nav>
     </header>
   );

@@ -7,21 +7,24 @@ import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Register from './components/Register/Register'
 import Login from './components/Login/Login'
 import { Toaster } from 'react-hot-toast'
+import AuthProvider from './AuthProvider'
 
 function App() {
 
   return (
     <>
-    <BrowserRouter>
-      <Toaster position='top-right' />
-      <Header />
-      <Routes>
-        <Route path='/' element={<Main />} />
-        <Route path='/register' element={<Register />} />
-        <Route path='/login' element={<Login />} />
-      </Routes>
-      <Footer />
-    </BrowserRouter>
+      <AuthProvider>
+        <BrowserRouter>
+          <Toaster position='top-right' />
+          <Header />
+          <Routes>
+            <Route path='/' element={<Main />} />
+            <Route path='/register' element={<Register />} />
+            <Route path='/login' element={<Login />} />
+          </Routes>
+          <Footer />
+        </BrowserRouter>
+      </AuthProvider>
     </>
   )
 }

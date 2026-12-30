@@ -26,6 +26,7 @@
 }
 
 .loginBtn,
+.logoutBtn,
 .registerBtn {
   padding: 10px 24px;
   font-size: 14px;
@@ -33,6 +34,12 @@
   border-radius: 7px;
   cursor: pointer;
   transition: all 0.2s ease;
+}
+
+.logoutBtn {
+  background-color: #ff1414;
+  color: #fff;
+  border: 1px solid ;
 }
 
 .loginBtn {

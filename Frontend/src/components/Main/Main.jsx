@@ -1,8 +1,12 @@
 
 import React from "react";
 import styles from "./Main.module.css";
+import { useNavigate } from "react-router-dom";
 
 const Main = () => {
+
+  const navigate = useNavigate()
+
   return (
     <main className={styles.main}>
       <div className={styles.contentBox}>
@@ -15,7 +19,7 @@ const Main = () => {
           your goals. Get started with Darwin today.
         </p>
 
-        <button className={styles.button}>
+        <button className={styles.button} onClick={() => navigate('/dashboard')}>
           Get Started
         </button>
       </div>

@@ -25,7 +25,7 @@ const Login = () => {
             const response = await axios.post('http://127.0.0.1:8000/api/token/', userData)
             localStorage.setItem('accessToken', response.data.access)
             localStorage.setItem('refreshToken', response.data.refresh)
-            navigate('/')
+            navigate('/dashboard')
             setIsLoggedIn(true)
         } 
         catch (error) {
